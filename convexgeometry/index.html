@@ -294,7 +294,7 @@ OTHER DEALINGS IN THE FONT SOFTWARE.
       -webkit-font-smoothing: antialiased;
     }
 
-    /* ---------- Conference introduction ---------- */
+    /* ---------- Workshop introduction ---------- */
     .hero {
       background: var(--cunef-white);
       position: relative;
@@ -381,7 +381,15 @@ OTHER DEALINGS IN THE FONT SOFTWARE.
       width: clamp(100px, 11vw, 124px);
       max-width: 100%;
       height: auto;
-      margin-bottom: clamp(18px, 2.4vw, 26px);
+      margin-bottom: 7px;
+    }
+
+    .hero-department {
+      margin-bottom: clamp(16px, 2vw, 22px);
+      color: var(--cunef-navy);
+      font-size: clamp(0.94rem, 1.5vw, 1.1rem);
+      font-weight: 700;
+      line-height: 1.35;
     }
 
     .hero h1 {
@@ -773,6 +781,7 @@ OTHER DEALINGS IN THE FONT SOFTWARE.
     <div class="hero-inner">
       <div>
         <img class="hero-brand" src="data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAxMTkgNDIiPjxwYXRoIGZpbGw9IiNGRjU3MDAiIGQ9Ik0yMC4zODQgMTkuNDI3Yy0xLjczNi43MDgtMy44NDUgMS4yNzUtNS45MjIgMS4yNzUtNC42MjcgMC03LjkyNS0yLjk0Ni03LjkyNS03LjhzMi45MjQtOC4wMTEgNy40MTYtOC4wMTFjMi4xNzcgMCA0LjE1MS41NjcgNi4xOTMgMS43MzhsLjUwOC01LjM1NEMxOC4zNzQuNTY3IDE2LjAyNyAwIDEzLjYxMiAwIDUuNzgzIDAgMCA0LjI4NyAwIDEyLjkwMmMwIDkuMzYgNy4zMTYgMTIuNjkgMTMuNjQ0IDEyLjY5IDMuMjMgMCA1LjI0My0uNTMzIDcuMDQ2LS45OTJ6TTQ3LjI2Ni40MjZINDAuOTR2MTQuMjVjMCAzLjI2Mi0uODUgNi4wMjYtNC4wODMgNi4wMjZzLTQuMDg0LTIuNzY1LTQuMDg0LTYuMDI1Vi40MjdoLTYuMzN2MTUuMzQ3YzAgNi43NyA0LjIyMSA5LjgxOSAxMC40MTQgOS44MTlzMTAuNDEtMy4wNSAxMC40MS05Ljgyek02OS4xOCAxNy4yM2gtLjA2OEw2MS4wODEuNDIyaC04LjA2M3YyNC43NDVoNS44MTVMNTguNjMgOC4yNTloLjA3Mmw4LjMwMSAxNi45MDhoNy44NlYuNDIyaC01Ljc4NnptNDAuMjQ5LTYuNzk2VjUuMTAyaDkuNTY0Vi40MjJoLTE1Ljg5MnYyNC43NDVoNi4zMjh2LTkuOTZoNi44MzJjMS41MTIgMCAyLjczOS0xLjI3OSAyLjczOS0yLjg1M3YtMS45MnpNODYuOTQ2IDIwLjQ4N3YtNS4yNjVoNy42NjljMS41MTEgMCAyLjczOC0xLjI3OSAyLjczOC0yLjg1NHYtMS45MzRIODYuOTVWNS4xMDJoMTAuNDAzVi40MjJIODAuNjJ2MjQuNzQ1aDE2LjczNHYtNC42OHpNNy44NjYgMzcuNjE0YzAgMS43My0uODUzIDIuNjg2LTIuMzk5IDIuNjg2LTEuNTQ1IDAtMi40MzgtLjk3Ny0yLjQzOC0yLjc1di01LjY2NkgxLjI4djUuNzNjMCAyLjY5NyAxLjU5NiA0LjM3MyA0LjE2MyA0LjM3M3M0LjE3NC0xLjY2NSA0LjE3NC00LjQ1MnYtNS42NTFoLTEuNzV6bTEyLjU0MS45ODVsLTUuMjI3LTYuNzE1aC0xLjV2OS45NTVoMS43MjF2LTYuODg1bDUuMzc1IDYuODg1aDEuMzU1di05Ljk1NWgtMS43MjV6bTcuNzc3LTYuNzE1aC0xLjc1djkuOTU4aDEuNzV6bTguMjc5IDcuMzY2bC0zLjAxMi03LjM2NmgtMS45MzNsNC4yMzggMTAuMDIzaDEuMzg4bDQuMjM4LTEwLjAyM2gtMS44OTN6bTkuOTEzLTEuNTkyaDQuOTg3di0xLjY3M2gtNC45ODd2LTIuNDI5aDUuNTc1di0xLjY3MmgtNy4zMjV2OS45NTVoNy4zOTN2LTEuNjczaC01LjY0M3ptMTcuMjk5LTIuNjY4YzAtLjgxMS0uMjg3LTEuNTUtLjgxLTIuMDc4LS42NTYtLjY2My0xLjY3LTEuMDI4LTIuODU0LTEuMDI4aC00LjI5MnY5Ljk1OGgxLjc1di0zLjU4N2gyLjA3NmwyLjY1MyAzLjU4N2gyLjE2NmwtMi45MTUtMy45MTNjMS40MDUtLjQ0MiAyLjIyNi0xLjUwMiAyLjIyNi0yLjk0bS02LjIwNi0xLjQyaDIuNDYzYy41OTUgMCAxLjk4LjE0MiAxLjk4IDEuNDg1IDAgLjkzNC0uNzgyIDEuNTM4LTEuOTk0IDEuNTM4aC0yLjQ1em0xMy43NSAyLjQzOGMtMi4wNC0uNDQyLTIuMTk4LS44NzYtMi4xOTgtMS40NjYgMC0uNjY2LjY1Mi0xLjEzIDEuNTg4LTEuMTMuODgyIDAgMS42NS4yOTQgMi40MTMuOTJsLjI4Ny4yMzkgMS4wMzYtMS4zODMtLjI3Mi0uMjJjLTEuMDM3LS44NC0yLjA5OC0xLjIxNy0zLjQzOS0xLjIxNy0xLjk1IDAtMy4zNjMgMS4yMTMtMy4zNjMgMi45MDcgMCAyLjAwNSAxLjYxIDIuNjM1IDMuMzU2IDMuMDE5IDEuOTQuNDEzIDIuMDk0Ljg2MSAyLjA5NCAxLjQyNiAwIC43Mi0uNjc0IDEuMjA2LTEuNjc4IDEuMjA2LTEuMTE1IDAtMS45NTQtLjM1Mi0yLjg5Ny0xLjIxM2wtLjI3Ni0uMjUtMS4xMDQgMS4zMjEuMjYxLjIzNmMxLjE4NyAxLjA3MSAyLjQ1MyAxLjU2NyAzLjk3NyAxLjU2NyAyLjA1IDAgMy40OC0xLjIyNCAzLjQ4LTMgMC0xLjk5Mi0xLjc0Mi0yLjYzMy0zLjI2Mi0yLjk2NnptOC44MzEtNC4xMjNINzguM3Y5Ljk1OGgxLjc1em03LjgzMyAwaC0zLjUzNXY5Ljk1OGgzLjUzNWMzLjAyMyAwIDUuMjE3LTIuMDkyIDUuMjE3LTUuMDA2cy0yLjE5NC00Ljk1Mi01LjIxNy00Ljk1Mm0zLjQzMSA1LjAwNmMwIDEuOTIyLTEuNDA5IDMuMjY1LTMuNDMgMy4yNjVoLTEuNzg2di02LjU4NGgxLjc4NWMyLjAxOSAwIDMuNDMxIDEuMzU0IDMuNDMxIDMuMzJtOC41MDUtNS4wNzZMOTUuMzI2IDQxLjg0aDEuODQ3bDEuMDgzLTIuNDRoNC41MWwxLjA3MiAyLjQ0aDEuOWwtNC40OTItMTAuMDI0aC0xLjQzem0tLjgzNSA1LjkyMmwxLjUzNC0zLjQ2IDEuNTI3IDMuNDZ6bTEzLjUyLTUuODUzaC0zLjUzNXY5Ljk1OGgzLjUzNWMzLjAyMiAwIDUuMjE2LTIuMDkyIDUuMjE2LTUuMDA2cy0yLjE5NC00Ljk1Mi01LjIxNi00Ljk1Mm0zLjQzMSA1LjAwNmMwIDEuOTIyLTEuNDA5IDMuMjY1LTMuNDMxIDMuMjY1aC0xLjc4NnYtNi41ODRoMS43ODZjMi4wMTggMCAzLjQzMSAxLjM1NCAzLjQzMSAzLjMyIi8+PC9zdmc+" width="119" height="42" alt="CUNEF Universidad" />
+        <p class="hero-department">Department of Mathematics</p>
         <h1>Convexity and Extremal Geometry in <span class="title-term">High Dimensions</span></h1>
         <p class="event-details">
           <strong>26 – 30 April 2027</strong><br />
@@ -811,9 +820,9 @@ OTHER DEALINGS IN THE FONT SOFTWARE.
       <!-- HOME -->
       <section id="home" class="page-section active">
         <div class="centered-column-block">
-          <h2>About the conference</h2>
+          <h2>About the Workshop</h2>
           <p class="lead">
-            This conference brings together researchers in convex and
+            This workshop brings together researchers in convex and
             high-dimensional geometry, from the classical theory of convex
             bodies to asymptotic geometric analysis and its connections with
             probability, functional analysis and metric geometry.
@@ -856,7 +865,7 @@ OTHER DEALINGS IN THE FONT SOFTWARE.
 
           <div>
             <h2>Contact</h2>
-            <p lang="es">Departamento de Matemáticas · CUNEF Universidad</p>
+            <p>Department of Mathematics · CUNEF Universidad</p>
             <p>
               If you have any questions, please contact:<br />
               <a class="contact-email" href="mailto:convex.geometry@cunef.edu">convex.geometry@cunef.edu</a>
@@ -871,7 +880,7 @@ OTHER DEALINGS IN THE FONT SOFTWARE.
             <a href="https://www.google.com/maps/search/?api=1&amp;query=40.448749%2C-3.715824">Calle Almansa, 101, 28040 Madrid, Spain</a>
           </address>
           <p>
-            The conference will start on <strong>Monday, 26 April 2027, at 9:00</strong>
+            The workshop will start on <strong>Monday, 26 April 2027, at 9:00</strong>
             and end on <strong>Friday, 30 April 2027, at 13:00</strong>.
           </p>
           <p>
@@ -882,7 +891,7 @@ OTHER DEALINGS IN THE FONT SOFTWARE.
         <section id="financial-support" class="financial-support" aria-labelledby="financial-support-title">
           <h2 id="financial-support-title">Financial Support</h2>
           <img class="financial-support-logo" src="data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAxMTkgNDIiPjxwYXRoIGZpbGw9IiNGRjU3MDAiIGQ9Ik0yMC4zODQgMTkuNDI3Yy0xLjczNi43MDgtMy44NDUgMS4yNzUtNS45MjIgMS4yNzUtNC42MjcgMC03LjkyNS0yLjk0Ni03LjkyNS03LjhzMi45MjQtOC4wMTEgNy40MTYtOC4wMTFjMi4xNzcgMCA0LjE1MS41NjcgNi4xOTMgMS43MzhsLjUwOC01LjM1NEMxOC4zNzQuNTY3IDE2LjAyNyAwIDEzLjYxMiAwIDUuNzgzIDAgMCA0LjI4NyAwIDEyLjkwMmMwIDkuMzYgNy4zMTYgMTIuNjkgMTMuNjQ0IDEyLjY5IDMuMjMgMCA1LjI0My0uNTMzIDcuMDQ2LS45OTJ6TTQ3LjI2Ni40MjZINDAuOTR2MTQuMjVjMCAzLjI2Mi0uODUgNi4wMjYtNC4wODMgNi4wMjZzLTQuMDg0LTIuNzY1LTQuMDg0LTYuMDI1Vi40MjdoLTYuMzN2MTUuMzQ3YzAgNi43NyA0LjIyMSA5LjgxOSAxMC40MTQgOS44MTlzMTAuNDEtMy4wNSAxMC40MS05Ljgyek02OS4xOCAxNy4yM2gtLjA2OEw2MS4wODEuNDIyaC04LjA2M3YyNC43NDVoNS44MTVMNTguNjMgOC4yNTloLjA3Mmw4LjMwMSAxNi45MDhoNy44NlYuNDIyaC01Ljc4NnptNDAuMjQ5LTYuNzk2VjUuMTAyaDkuNTY0Vi40MjJoLTE1Ljg5MnYyNC43NDVoNi4zMjh2LTkuOTZoNi44MzJjMS41MTIgMCAyLjczOS0xLjI3OSAyLjczOS0yLjg1M3YtMS45MnpNODYuOTQ2IDIwLjQ4N3YtNS4yNjVoNy42NjljMS41MTEgMCAyLjczOC0xLjI3OSAyLjczOC0yLjg1NHYtMS45MzRIODYuOTVWNS4xMDJoMTAuNDAzVi40MjJIODAuNjJ2MjQuNzQ1aDE2LjczNHYtNC42OHpNNy44NjYgMzcuNjE0YzAgMS43My0uODUzIDIuNjg2LTIuMzk5IDIuNjg2LTEuNTQ1IDAtMi40MzgtLjk3Ny0yLjQzOC0yLjc1di01LjY2NkgxLjI4djUuNzNjMCAyLjY5NyAxLjU5NiA0LjM3MyA0LjE2MyA0LjM3M3M0LjE3NC0xLjY2NSA0LjE3NC00LjQ1MnYtNS42NTFoLTEuNzV6bTEyLjU0MS45ODVsLTUuMjI3LTYuNzE1aC0xLjV2OS45NTVoMS43MjF2LTYuODg1bDUuMzc1IDYuODg1aDEuMzU1di05Ljk1NWgtMS43MjV6bTcuNzc3LTYuNzE1aC0xLjc1djkuOTU4aDEuNzV6bTguMjc5IDcuMzY2bC0zLjAxMi03LjM2NmgtMS45MzNsNC4yMzggMTAuMDIzaDEuMzg4bDQuMjM4LTEwLjAyM2gtMS44OTN6bTkuOTEzLTEuNTkyaDQuOTg3di0xLjY3M2gtNC45ODd2LTIuNDI5aDUuNTc1di0xLjY3MmgtNy4zMjV2OS45NTVoNy4zOTN2LTEuNjczaC01LjY0M3ptMTcuMjk5LTIuNjY4YzAtLjgxMS0uMjg3LTEuNTUtLjgxLTIuMDc4LS42NTYtLjY2My0xLjY3LTEuMDI4LTIuODU0LTEuMDI4aC00LjI5MnY5Ljk1OGgxLjc1di0zLjU4N2gyLjA3NmwyLjY1MyAzLjU4N2gyLjE2NmwtMi45MTUtMy45MTNjMS40MDUtLjQ0MiAyLjIyNi0xLjUwMiAyLjIyNi0yLjk0bS02LjIwNi0xLjQyaDIuNDYzYy41OTUgMCAxLjk4LjE0MiAxLjk4IDEuNDg1IDAgLjkzNC0uNzgyIDEuNTM4LTEuOTk0IDEuNTM4aC0yLjQ1em0xMy43NSAyLjQzOGMtMi4wNC0uNDQyLTIuMTk4LS44NzYtMi4xOTgtMS40NjYgMC0uNjY2LjY1Mi0xLjEzIDEuNTg4LTEuMTMuODgyIDAgMS42NS4yOTQgMi40MTMuOTJsLjI4Ny4yMzkgMS4wMzYtMS4zODMtLjI3Mi0uMjJjLTEuMDM3LS44NC0yLjA5OC0xLjIxNy0zLjQzOS0xLjIxNy0xLjk1IDAtMy4zNjMgMS4yMTMtMy4zNjMgMi45MDcgMCAyLjAwNSAxLjYxIDIuNjM1IDMuMzU2IDMuMDE5IDEuOTQuNDEzIDIuMDk0Ljg2MSAyLjA5NCAxLjQyNiAwIC43Mi0uNjc0IDEuMjA2LTEuNjc4IDEuMjA2LTEuMTE1IDAtMS45NTQtLjM1Mi0yLjg5Ny0xLjIxM2wtLjI3Ni0uMjUtMS4xMDQgMS4zMjEuMjYxLjIzNmMxLjE4NyAxLjA3MSAyLjQ1MyAxLjU2NyAzLjk3NyAxLjU2NyAyLjA1IDAgMy40OC0xLjIyNCAzLjQ4LTMgMC0xLjk5Mi0xLjc0Mi0yLjYzMy0zLjI2Mi0yLjk2NnptOC44MzEtNC4xMjNINzguM3Y5Ljk1OGgxLjc1em03LjgzMyAwaC0zLjUzNXY5Ljk1OGgzLjUzNWMzLjAyMyAwIDUuMjE3LTIuMDkyIDUuMjE3LTUuMDA2cy0yLjE5NC00Ljk1Mi01LjIxNy00Ljk1Mm0zLjQzMSA1LjAwNmMwIDEuOTIyLTEuNDA5IDMuMjY1LTMuNDMgMy4yNjVoLTEuNzg2di02LjU4NGgxLjc4NWMyLjAxOSAwIDMuNDMxIDEuMzU0IDMuNDMxIDMuMzJtOC41MDUtNS4wNzZMOTUuMzI2IDQxLjg0aDEuODQ3bDEuMDgzLTIuNDRoNC41MWwxLjA3MiAyLjQ0aDEuOWwtNC40OTItMTAuMDI0aC0xLjQzem0tLjgzNSA1LjkyMmwxLjUzNC0zLjQ2IDEuNTI3IDMuNDZ6bTEzLjUyLTUuODUzaC0zLjUzNXY5Ljk1OGgzLjUzNWMzLjAyMiAwIDUuMjE2LTIuMDkyIDUuMjE2LTUuMDA2cy0yLjE5NC00Ljk1Mi01LjIxNi00Ljk1Mm0zLjQzMSA1LjAwNmMwIDEuOTIyLTEuNDA5IDMuMjY1LTMuNDMxIDMuMjY1aC0xLjc4NnYtNi41ODRoMS43ODZjMi4wMTggMCAzLjQzMSAxLjM1NCAzLjQzMSAzLjMyIi8+PC9zdmc+" width="119" height="42" alt="" />
-          <p>This conference is funded exclusively by CUNEF Universidad.</p>
+          <p>This workshop is funded exclusively by CUNEF Universidad.</p>
         </section>
       </section>
 
@@ -916,24 +925,24 @@ OTHER DEALINGS IN THE FONT SOFTWARE.
       <!-- LEGAL NOTICE -->
       <section id="legal-notice" class="page-section legal-notice" aria-labelledby="legal-notice-title">
         <h2 id="legal-notice-title">Legal Notice</h2>
-        <h3>Website publisher</h3>
-        <p>Oscar Ortega Moreno publishes this website for the conference <em>Convexity and Extremal Geometry in High Dimensions</em>.</p>
+        <h3>The Organizers</h3>
+        <p>Leo Brauner, Ángel D. Martínez and Oscar Ortega-Moreno.</p>
+        <h3>Website Contact</h3>
         <address>
           Oscar Ortega Moreno<br />
           c/o CUNEF Universidad, Campus Almansa<br />
           Calle Almansa, 101, 28040 Madrid, Spain<br />
           <a class="contact-email" href="mailto:convex.geometry@cunef.edu">convex.geometry@cunef.edu</a>
         </address>
-        <h3>Conference information</h3>
+        <h3>Workshop information</h3>
         <p>
-          The conference takes place from 26 to 30 April 2027 at CUNEF Universidad, Campus Almansa, Madrid.
-          The organisers are Leo Brauner, Ángel D. Martínez and Oscar Ortega-Moreno. Participation is free
-          and requires registration when it opens.
+          The workshop takes place from 26 to 30 April 2027 at CUNEF Universidad, Campus Almansa, Madrid.
+          Participation is free and requires registration when it opens.
         </p>
         <p>
-          This website provides the conference programme, venue and registration information.
+          This website provides the workshop programme, venue and registration information.
           GitHub Pages hosts the site. See the <a href="#privacy-policy">Privacy Policy</a> for information
-          on website visits and conference enquiries.
+          on website visits and workshop enquiries.
         </p>
         <p class="note">Last updated <time datetime="2026-12-14">14 December 2026</time>.</p>
       </section>
@@ -941,32 +950,36 @@ OTHER DEALINGS IN THE FONT SOFTWARE.
       <!-- PRIVACY -->
       <section id="privacy-policy" class="page-section legal-notice" aria-labelledby="privacy-title">
         <h2 id="privacy-title">Privacy Policy</h2>
-        <h3>Data controller</h3>
-        <p>Oscar Ortega Moreno is responsible for personal data processed for this website and conference enquiries.</p>
+        <h3>Joint Data Controllers</h3>
+        <p>
+          Leo Brauner, Ángel D. Martínez and Oscar Ortega Moreno jointly determine how personal data
+          is used for this website and workshop enquiries.
+        </p>
+        <h3>Privacy Contact</h3>
         <address>
           Oscar Ortega Moreno<br />
           c/o CUNEF Universidad, Campus Almansa<br />
           Calle Almansa, 101, 28040 Madrid, Spain<br />
           <a class="contact-email" href="mailto:convex.geometry@cunef.edu">convex.geometry@cunef.edu</a>
         </address>
-        <h3>Conference enquiries</h3>
+        <h3>Workshop enquiries</h3>
         <p>
-          When you email the conference, we use your email address and any name or other information you include
+          When you email the workshop, we use your email address and any name or other information you include
           to answer your enquiry and deal with related follow-up. We rely on our legitimate interest in organising
-          the conference and responding to enquiries under Article 6(1)(f) of the GDPR.
+          the workshop and responding to enquiries under Article 6(1)(f) of the GDPR.
           Contacting us is optional. We need a reply address to respond.
         </p>
         <p>
-          The conference mailbox uses CUNEF Universidad’s Microsoft 365 email service. People authorised to
-          handle conference correspondence may access messages for that purpose. We retain messages for as
+          The workshop mailbox uses CUNEF Universidad’s Microsoft 365 email service. People authorised to
+          handle workshop correspondence may access messages for that purpose. We retain messages for as
           long as needed to resolve the enquiry and related follow-up, or for longer when a legal obligation
           or the handling of a claim requires it.
         </p>
-        <h3>Conference programme</h3>
+        <h3>Workshop programme</h3>
         <p>
           The website publishes the names and, where listed, affiliations of speakers and organisers in the
-          conference information. The purpose is to identify the people involved and inform prospective
-          attendees about the event. The legal basis is our legitimate interest in publicising the conference
+          workshop information. The purpose is to identify the people involved and inform prospective
+          attendees about the event. The legal basis is our legitimate interest in publicising the workshop
           under Article 6(1)(f) of the GDPR. We keep these details while they serve the published programme or record of the event.
         </p>
         <h3>Website visits</h3>
@@ -990,9 +1003,9 @@ OTHER DEALINGS IN THE FONT SOFTWARE.
         </p>
         <h3>Your rights</h3>
         <p>
-          You can use the conference email above to ask for access to, correction or deletion of your
-          data, to restrict or object to its use, or to request portability where applicable. You can
-          also <a href="https://www.aepd.es/preguntas-frecuentes/13-reclamaciones/FAQ-1301-como-puedo-interponer-una-reclamacion-si-han-vulnerado-mis-datos-de-caracter-personal">lodge a complaint with the Spanish Data Protection Agency (AEPD)</a>.
+          You can use the workshop email above to ask for access to, correction or deletion of your
+          data, to restrict or object to its use, or to request portability where applicable. You may
+          exercise your rights with any of the joint controllers. You can also <a href="https://www.aepd.es/preguntas-frecuentes/13-reclamaciones/FAQ-1301-como-puedo-interponer-una-reclamacion-si-han-vulnerado-mis-datos-de-caracter-personal">lodge a complaint with the Spanish Data Protection Agency (AEPD)</a>.
         </p>
         <p class="note">Last updated <time datetime="2026-12-14">14 December 2026</time>.</p>
       </section>
